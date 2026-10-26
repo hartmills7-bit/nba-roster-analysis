@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+
+# Temporary Python files
+__pycache__/
+*.pyc
+
+# Local editor settings
+.vscode/
+
+# Backup script
+main_backup.py

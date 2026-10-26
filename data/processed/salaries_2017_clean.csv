@@ -1,0 +1,578 @@
+Rank,Player,Position,Salary_Team,Salary,name_key
+1,LeBron James,F,Cleveland Cavaliers,30963450,lebronjames
+2,Kevin Durant,F,Golden State Warriors,26540100,kevindurant
+3,Mike Conley,G,Memphis Grizzlies,26540100,mikeconley
+4,James Harden,G,Houston Rockets,26540100,jamesharden
+5,Russell Westbrook,G,Oklahoma City Thunder,26540100,russellwestbrook
+6,DeMar DeRozan,G,Toronto Raptors,26540100,demarderozan
+7,Al Horford,C,Boston Celtics,26540100,alhorford
+8,Dirk Nowitzki,F,Dallas Mavericks,25000000,dirknowitzki
+9,Carmelo Anthony,PF,New York Knicks,24559380,carmeloanthony
+10,Damian Lillard,G,Portland Trail Blazers,24328425,damianlillard
+11,Chris Bosh,PF,Miami Heat,23741060,chrisbosh
+12,Dwyane Wade,G,Chicago Bulls,23200000,dwyanewade
+13,Dwight Howard,C,Atlanta Hawks,23180275,dwighthoward
+14,Chris Paul,G,LA Clippers,22868827,chrispaul
+15,Hassan Whiteside,C,Miami Heat,22116750,hassanwhiteside
+16,Harrison Barnes,F,Dallas Mavericks,22116750,harrisonbarnes
+17,Bradley Beal,G,Washington Wizards,22116750,bradleybeal
+18,Anthony Davis,F,New Orleans Pelicans,22116750,anthonydavis
+19,Andre Drummond,C,Detroit Pistons,22116750,andredrummond
+20,Chandler Parsons,SF,Memphis Grizzlies,22116750,chandlerparsons
+21,Derrick Rose,PG,New York Knicks,21323252,derrickrose
+22,Marc Gasol,C,Memphis Grizzlies,21165675,marcgasol
+23,Brook Lopez,C,Brooklyn Nets,21165675,brooklopez
+24,Kevin Love,F,Cleveland Cavaliers,21165675,kevinlove
+25,DeAndre Jordan,C,LA Clippers,21165675,deandrejordan
+26,Nicolas Batum,F,Charlotte Hornets,20869566,nicolasbatum
+27,LaMarcus Aldridge,C,San Antonio Spurs,20575005,lamarcusaldridge
+28,Blake Griffin,PF,LA Clippers,20140839,blakegriffin
+29,Paul Millsap,PF,Atlanta Hawks,20072033,paulmillsap
+30,Ryan Anderson,PF,Houston Rockets,18735364,ryananderson
+31,Allen Crabbe,G,Portland Trail Blazers,18500000,allencrabbe
+32,Paul George,F,Indiana Pacers,18314532,paulgeorge
+33,Luol Deng,F,Los Angeles Lakers,18000000,luoldeng
+34,Kawhi Leonard,F,San Antonio Spurs,17638063,kawhileonard
+35,Kyrie Irving,G,Cleveland Cavaliers,17638063,kyrieirving
+36,Jimmy Butler III,F,Chicago Bulls,17552209,jimmybutleriii
+37,Tobias Harris,F,Detroit Pistons,17200000,tobiasharris
+38,Greg Monroe,C,Milwaukee Bucks,17145838,gregmonroe
+39,Enes Freedom,C,Oklahoma City Thunder,17145838,enesfreedom
+40,Wesley Matthews,SG,Dallas Mavericks,17145838,wesleymatthews
+41,Bismack Biyombo,C,Orlando Magic,17000000,bismackbiyombo
+42,Joakim Noah,C,New York Knicks,17000000,joakimnoah
+43,Evan Fournier,SG,Orlando Magic,17000000,evanfournier
+44,John Wall,PG,Washington Wizards,16957900,johnwall
+45,DeMarcus Cousins,C,New Orleans Pelicans,16957900,demarcuscousins
+46,Klay Thompson,G,Golden State Warriors,16663575,klaythompson
+47,Evan Turner,G,Portland Trail Blazers,16393443,evanturner
+48,Gordon Hayward,SF,Utah Jazz,16073140,gordonhayward
+49,Timofey Mozgov,C,Los Angeles Lakers,16000000,timofeymozgov
+50,Ian Mahinmi,C,Washington Wizards,15944154,ianmahinmi
+51,Goran Dragic,PG,Miami Heat,15891725,gorandragic
+52,Kent Bazemore,SF,Atlanta Hawks,15730338,kentbazemore
+53,Pau Gasol,PF,San Antonio Spurs,15500000,paugasol
+54,Draymond Green,F,Golden State Warriors,15330435,draymondgreen
+55,Tristan Thompson,C,Cleveland Cavaliers,15330435,tristanthompson
+56,Khris Middleton,F,Milwaukee Bucks,15200000,khrismiddleton
+57,Danilo Gallinari,PF,Denver Nuggets,15050000,danilogallinari
+58,Jeff Green,F,Orlando Magic,15000000,jeffgreen
+59,Reggie Jackson,PG,Detroit Pistons,14956522,reggiejackson
+60,Tony Parker,G,San Antonio Spurs,14445313,tonyparker
+61,Jonas Valanciunas,C,Toronto Raptors,14382023,jonasvalanciunas
+62,DeMarre Carroll,F,Toronto Raptors,14200000,demarrecarroll
+63,Thaddeus Young,F,Indiana Pacers,14153652,thaddeusyoung
+64,Manu Ginobili,G,San Antonio Spurs,14000000,manuginobili
+65,Eric Bledsoe,SG,Phoenix Suns,14000000,ericbledsoe
+66,Rajon Rondo,PG,Chicago Bulls,14000000,rajonrondo
+67,Ricky Rubio,PG,Minnesota Timberwolves,13550000,rickyrubio
+68,Rudy Gay,SF,Sacramento Kings,13333333,rudygay
+69,Jamal Crawford,G,LA Clippers,13253012,jamalcrawford
+70,Robin Lopez,C,Chicago Bulls,13219250,robinlopez
+71,Michael Kidd-Gilchrist,F,Charlotte Hornets,13000000,michaelkiddgilchrist
+72,JR Smith,G,Cleveland Cavaliers,12800000,jrsmith
+73,Brandon Knight,PG,Phoenix Suns,12606250,brandonknight
+74,John Henson,F,Milwaukee Bucks,12517606,johnhenson
+75,Miles Plumlee,C,Charlotte Hornets,12500000,milesplumlee
+76,Jordan Clarkson,G,Los Angeles Lakers,12500000,jordanclarkson
+77,Arron Afflalo,G,Sacramento Kings,12500000,arronafflalo
+78,Tyson Chandler,C,Phoenix Suns,12415000,tysonchandler
+79,Eric Gordon,G,Houston Rockets,12385364,ericgordon
+80,Marvin Williams,F,Charlotte Hornets,12250000,marvinwilliams
+81,Serge Ibaka,F,Toronto Raptors,12250000,sergeibaka
+82,Stephen Curry,G,Golden State Warriors,12112359,stephencurry
+83,Nikola Pekovic,C,Minnesota Timberwolves,12100000,nikolapekovic
+84,Kenneth Faried,F,Denver Nuggets,12078652,kennethfaried
+85,Kyle Lowry,G,Toronto Raptors,12000000,kylelowry
+86,Amir Johnson,F,Boston Celtics,12000000,amirjohnson
+87,Marcin Gortat,C,Washington Wizards,12000000,marcingortat
+88,Kemba Walker,PG,Charlotte Hornets,12000000,kembawalker
+89,Nikola Vucevic,C,Orlando Magic,11750000,nikolavucevic
+90,Jeremy Lin,G,Brooklyn Nets,11483254,jeremylin
+91,Jrue Holiday,G,New Orleans Pelicans,11286518,jrueholiday
+92,Courtney Lee,G,New York Knicks,11242000,courtneylee
+93,Solomon Hill,SF,New Orleans Pelicans,11241218,solomonhill
+94,Wilson Chandler,F,Denver Nuggets,11233146,wilsonchandler
+95,Andre Iguodala,F,Golden State Warriors,11131368,andreiguodala
+96,Derrick Favors,F,Utah Jazz,11050000,derrickfavors
+97,Austin Rivers,SG,LA Clippers,11000000,austinrivers
+98,Joe Johnson,G,Utah Jazz,11000000,joejohnson
+99,Jon Leuer,F,Detroit Pistons,10991957,jonleuer
+100,Monta Ellis,SG,Indiana Pacers,10763500,montaellis
+101,Mirza Teletovic,PF,Milwaukee Bucks,10500000,mirzateletovic
+102,Jared Dudley,SF,Phoenix Suns,10470000,jareddudley
+103,Zach Randolph,F,Memphis Grizzlies,10361445,zachrandolph
+104,Al Jefferson,C,Indiana Pacers,10314532,aljefferson
+105,Tyreke Evans,G,Sacramento Kings,10203755,tyrekeevans
+106,Alec Burks,SG,Utah Jazz,10154495,alecburks
+107,Terrence Ross,G,Orlando Magic,10000000,terrenceross
+108,Danny Green,F,San Antonio Spurs,10000000,dannygreen
+109,Omer Asik,C,New Orleans Pelicans,9904494,omerasik
+110,Iman Shumpert,G,Cleveland Cavaliers,9662922,imanshumpert
+111,Matthew Dellavedova,G,Milwaukee Bucks,9607500,matthewdellavedova
+112,Jerryd Bayless,G,Philadelphia 76ers,9424084,jerrydbayless
+113,Trevor Booker,F,Brooklyn Nets,9250000,trevorbooker
+114,Meyers Leonard,C,Portland Trail Blazers,9213483,meyersleonard
+115,Gerald Henderson,SG,Philadelphia 76ers,9000000,geraldhenderson
+116,Maurice Harkless,SF,Portland Trail Blazers,8988765,mauriceharkless
+117,Taj Gibson,F,Oklahoma City Thunder,8950000,tajgibson
+118,Jeff Teague,PG,Indiana Pacers,8800000,jeffteague
+119,Tiago Splitter,C,Philadelphia 76ers,8550000,tiagosplitter
+120,Ersan Ilyasova,PF,Atlanta Hawks,8400000,ersanilyasova
+121,Dwight Powell,F,Dallas Mavericks,8375000,dwightpowell
+122,Avery Bradley,PG,Boston Celtics,8269663,averybradley
+123,E'Twaun Moore,G,New Orleans Pelicans,8081363,etwaunmoore
+124,Darrell Arthur,F,Denver Nuggets,8070175,darrellarthur
+125,Kosta Koufos,C,Sacramento Kings,8046500,kostakoufos
+126,Garrett Temple,G,Sacramento Kings,8000000,garretttemple
+127,Kevin Garnett,PF,Minnesota Timberwolves,8000000,kevingarnett
+128,Yi Jianlian,SF,Los Angeles Lakers,8000000,yijianlian
+129,George Hill,PG,Utah Jazz,8000000,georgehill
+130,Anthony Tolliver,PF,Sacramento Kings,8000000,anthonytolliver
+131,Tyler Zeller,C,Boston Celtics,8000000,tylerzeller
+132,Trevor Ariza,SF,Houston Rockets,7806971,trevorariza
+133,Channing Frye,F,Cleveland Cavaliers,7806971,channingfrye
+134,Al-Farouq Aminu,SF,Portland Trail Blazers,7680965,alfarouqaminu
+135,Cole Aldrich,C,Minnesota Timberwolves,7643979,colealdrich
+136,Corey Brewer,F,Los Angeles Lakers,7612172,coreybrewer
+137,Festus Ezeli,C,Portland Trail Blazers,7400000,festusezeli
+138,Markieff Morris,PF,Washington Wizards,7400000,markieffmorris
+139,JJ Redick,SG,LA Clippers,7377500,jjredick
+140,Cory Joseph,PG,Toronto Raptors,7315000,coryjoseph
+141,D.J. Augustin,G,Orlando Magic,7250000,djaugustin
+142,Boris Diaw,C,Utah Jazz,7000000,borisdiaw
+143,Rodney Stuckey,PG,Indiana Pacers,7000000,rodneystuckey
+144,Boban Marjanovic,C,Detroit Pistons,7000000,bobanmarjanovic
+145,Lou Williams,SG,Houston Rockets,7000000,louwilliams
+146,Ed Davis,C,Portland Trail Blazers,6666667,eddavis
+147,Isaiah Thomas,G,Boston Celtics,6587132,isaiahthomas
+148,Victor Oladipo,SG,Oklahoma City Thunder,6552961,victoroladipo
+149,Jodie Meeks,G,Orlando Magic,6540000,jodiemeeks
+150,Jeremy Lamb,SG,Charlotte Hornets,6511628,jeremylamb
+151,Aron Baynes,C,Detroit Pistons,6500000,aronbaynes
+152,Carl Landry,PF,Philadelphia 76ers,6500000,carllandry
+153,Tim Duncan,C,San Antonio Spurs,6393750,timduncan
+154,Spencer Hawes,PF,Milwaukee Bucks,6348759,spencerhawes
+155,Marco Belinelli,G,Charlotte Hornets,6333333,marcobelinelli
+156,Jae Crowder,PF,Boston Celtics,6286408,jaecrowder
+157,Lance Thomas,F,New York Knicks,6191000,lancethomas
+158,Tarik Black,F,Los Angeles Lakers,6191000,tarikblack
+159,Patrick Patterson,PF,Toronto Raptors,6050000,patrickpatterson
+160,Andrew Wiggins,F,Minnesota Timberwolves,6006600,andrewwiggins
+161,Ish Smith,PG,Detroit Pistons,6000000,ishsmith
+162,Ramon Sessions,G,Charlotte Hornets,6000000,ramonsessions
+163,Patrick Beverley,PG,Houston Rockets,6000000,patrickbeverley
+164,Wayne Ellington,SG,Miami Heat,6000000,wayneellington
+165,Alex Abrines,G,Oklahoma City Thunder,5994764,alexabrines
+166,Karl-Anthony Towns,C,Minnesota Timberwolves,5960160,karlanthonytowns
+167,Ben Simmons,G,Sacramento Kings,5903160,bensimmons
+168,Otto Porter Jr.,SF,Washington Wizards,5893981,ottoporterjr
+169,Nikola Mirotic,F,Chicago Bulls,5782450,nikolamirotic
+170,Shaun Livingston,G,Golden State Warriors,5782450,shaunlivingston
+171,Josh McRoberts,PF,Miami Heat,5782450,joshmcroberts
+172,Brandan Wright,F,Memphis Grizzlies,5709880,brandanwright
+173,Wesley Johnson,F,LA Clippers,5628000,wesleyjohnson
+174,Tyler Johnson,G,Miami Heat,5628000,tylerjohnson
+175,Jared Sullinger,C,Toronto Raptors,5628000,jaredsullinger
+176,Tony Allen,SG,Memphis Grizzlies,5505618,tonyallen
+177,Luis Scola,F,Brooklyn Nets,5500000,luisscola
+178,Nick Young,G,Los Angeles Lakers,5443918,nickyoung
+179,Jabari Parker,PF,Milwaukee Bucks,5374320,jabariparker
+180,D'Angelo Russell,G,Los Angeles Lakers,5332800,dangelorussell
+181,Cody Zeller,C,Charlotte Hornets,5318313,codyzeller
+182,P.J. Tucker,PF,Toronto Raptors,5300000,pjtucker
+183,Brandon Ingram,F,Los Angeles Lakers,5281680,brandoningram
+184,Kyle Korver,G,Cleveland Cavaliers,5239437,kylekorver
+185,Darren Collison,PG,Sacramento Kings,5229454,darrencollison
+186,Langston Galloway,SG,Sacramento Kings,5200000,langstongalloway
+187,C.J. Watson,PG,Orlando Magic,5000000,cjwatson
+188,Brandon Jennings,G,Washington Wizards,5000000,brandonjennings
+189,Jonas Jerebko,F,Boston Celtics,5000000,jonasjerebko
+190,Roy Hibbert,C,Denver Nuggets,5000000,royhibbert
+191,Jason Smith,F,Washington Wizards,5000000,jasonsmith
+192,Kyle Singler,F,Oklahoma City Thunder,4837500,kylesingler
+193,Mike Dunleavy,SG,Atlanta Hawks,4837500,mikedunleavy
+194,Joel Embiid,C,Philadelphia 76ers,4826160,joelembiid
+195,Alex Len,C,Phoenix Suns,4823621,alexlen
+196,Jahlil Okafor,C,Philadelphia 76ers,4788840,jahlilokafor
+197,Jaylen Brown,G,Boston Celtics,4743000,jaylenbrown
+198,Alexis Ajinca,C,New Orleans Pelicans,4638203,alexisajinca
+199,Marcus Morris Sr.,F,Detroit Pistons,4625000,marcusmorrissr
+200,CJ Miles,G,Indiana Pacers,4583450,cjmiles
+201,Jameer Nelson,G,Denver Nuggets,4540525,jameernelson
+202,Nerlens Noel,C,Dallas Mavericks,4384490,nerlensnoel
+203,Aaron Gordon,F,Orlando Magic,4351320,aarongordon
+204,Greivis Vasquez,PG,Brooklyn Nets,4347826,greivisvasquez
+205,Kristaps Porzingis,C,New York Knicks,4317720,kristapsporzingis
+206,Dragan Bender,F,Phoenix Suns,4276320,draganbender
+207,Vince Carter,G,Memphis Grizzlies,4264057,vincecarter
+208,Devin Harris,G,Dallas Mavericks,4227996,devinharris
+209,J.J. Barea,G,Dallas Mavericks,4096950,jjbarea
+210,Ben McLemore,SG,Sacramento Kings,4008882,benmclemore
+211,Lavoy Allen,F,Indiana Pacers,4000000,lavoyallen
+212,Leandro Barbosa,G,Phoenix Suns,4000000,leandrobarbosa
+213,Kris Humphries,PF,Atlanta Hawks,4000000,krishumphries
+214,Jordan Hill,C,Minnesota Timberwolves,4000000,jordanhill
+215,Udonis Haslem,PF,Miami Heat,4000000,udonishaslem
+216,Lance Stephenson,G,Indiana Pacers,4000000,lancestephenson
+217,James Johnson,F,Miami Heat,4000000,jamesjohnson
+218,Dante Exum,G,Utah Jazz,3940320,danteexum
+219,Kyle O'Quinn,C,New York Knicks,3918750,kyleoquinn
+220,Kris Dunn,G,Minnesota Timberwolves,3872520,krisdunn
+221,Thabo Sefolosha,F,Atlanta Hawks,3850000,thabosefolosha
+222,Nemanja Bjelica,PF,Minnesota Timberwolves,3800000,nemanjabjelica
+223,Nick Collison,F,Oklahoma City Thunder,3750000,nickcollison
+224,Bojan Bogdanovic,SF,Washington Wizards,3730653,bojanbogdanovic
+225,Kentavious Caldwell-Pope,G,Detroit Pistons,3678319,kentaviouscaldwellpope
+226,Quincy Pondexter,F,San Antonio Spurs,3617978,quincypondexter
+227,Patty Mills,PG,San Antonio Spurs,3578948,pattymills
+228,Marcus Smart,G,Boston Celtics,3578880,marcussmart
+229,Willie Cauley-Stein,C,Sacramento Kings,3551160,williecauleystein
+230,Drew Gooden,PF,Washington Wizards,3547000,drewgooden
+231,Will Barton,G,Denver Nuggets,3533333,willbarton
+232,Paul Pierce,SF,LA Clippers,3527920,paulpierce
+233,Buddy Hield,G,Sacramento Kings,3517200,buddyhield
+234,Mike Miller,SG,Denver Nuggets,3500000,mikemiller
+235,Anthony Morrow,SG,Chicago Bulls,3488000,anthonymorrow
+236,Trey Burke,PG,Washington Wizards,3386598,treyburke
+237,Mike Scott,PF,Atlanta Hawks,3333334,mikescott
+238,KJ McDaniels,F,Brooklyn Nets,3333333,kjmcdaniels
+239,Troy Daniels,G,Memphis Grizzlies,3332940,troydaniels
+240,Julius Randle,F,Los Angeles Lakers,3267120,juliusrandle
+241,Emmanuel Mudiay,G,Denver Nuggets,3241800,emmanuelmudiay
+242,CJ McCollum,G,Portland Trail Blazers,3219579,cjmccollum
+243,Jamal Murray,G,Denver Nuggets,3210840,jamalmurray
+244,Michael Carter-Williams,G,Chicago Bulls,3183526,michaelcarterwilliams
+245,Steven Adams,C,Oklahoma City Thunder,3140517,stevenadams
+246,Kelly Olynyk,F,Boston Celtics,3094014,kellyolynyk
+247,Shabazz Muhammad,F,Minnesota Timberwolves,3046299,shabazzmuhammad
+248,Justin Hamilton,C,Brooklyn Nets,3000000,justinhamilton
+249,Tibor Pleiss,C,Philadelphia 76ers,3000000,tiborpleiss
+250,Giannis Antetokounmpo,F,Milwaukee Bucks,2995421,giannisantetokounmpo
+251,Nik Stauskas,G,Philadelphia 76ers,2993040,nikstauskas
+252,Dante Cunningham,F,New Orleans Pelicans,2978250,dantecunningham
+253,Stanley Johnson,SF,Detroit Pistons,2969880,stanleyjohnson
+254,Marquese Chriss,SF,Phoenix Suns,2941440,marquesechriss
+255,Seth Curry,G,Dallas Mavericks,2898000,sethcurry
+256,Dewayne Dedmon,C,San Antonio Spurs,2898000,dewaynededmon
+257,Mindaugas Kuzminskas,F,New York Knicks,2898000,mindaugaskuzminskas
+258,Dion Waiters,G,Miami Heat,2898000,dionwaiters
+259,Zaza Pachulia,C,Golden State Warriors,2898000,zazapachulia
+260,James Ennis III,F,Memphis Grizzlies,2898000,jamesennisiii
+261,Nene Hilario,C,Houston Rockets,2898000,nenehilario
+262,Tomas Satoransky,SG,Washington Wizards,2870813,tomassatoransky
+263,Noah Vonleh,PF,Portland Trail Blazers,2751360,noahvonleh
+264,Frank Kaminsky,F,Charlotte Hornets,2730000,frankkaminsky
+265,Dennis Schroder,G,Atlanta Hawks,2708582,dennisschroder
+266,Jakob Poeltl,C,Toronto Raptors,2703960,jakobpoeltl
+267,Aaron Brooks,G,Indiana Pacers,2700000,aaronbrooks
+268,Justise Winslow,PF,Miami Heat,2593440,justisewinslow
+269,Thon Maker,F,Milwaukee Bucks,2568600,thonmaker
+270,Randy Foye,SG,Brooklyn Nets,2500000,randyfoye
+271,Richard Jefferson,F,Cleveland Cavaliers,2500000,richardjefferson
+272,Malcolm Delaney,G,Atlanta Hawks,2500000,malcolmdelaney
+273,Doug McDermott,F,Oklahoma City Thunder,2483040,dougmcdermott
+274,Myles Turner,C,Indiana Pacers,2463840,mylesturner
+275,Domantas Sabonis,F,Oklahoma City Thunder,2440200,domantassabonis
+276,Shelvin Mack,G,Utah Jazz,2433334,shelvinmack
+277,Tony Snell,SF,Milwaukee Bucks,2368327,tonysnell
+278,Gorgui Dieng,C,Minnesota Timberwolves,2348783,gorguidieng
+279,Trey Lyles,F,Utah Jazz,2340600,treylyles
+280,Mason Plumlee,C,Denver Nuggets,2328530,masonplumlee
+281,Taurean Prince,F,Atlanta Hawks,2318280,taureanprince
+282,Dario Saric,F,Philadelphia 76ers,2318280,dariosaric
+283,Tim Hardaway Jr.,G,Atlanta Hawks,2281605,timhardawayjr
+284,Reggie Bullock Jr.,SF,Detroit Pistons,2255644,reggiebullockjr
+285,Zach LaVine,G,Minnesota Timberwolves,2240880,zachlavine
+286,Devin Booker,G,Phoenix Suns,2223600,devinbooker
+287,Luc Mbah a Moute,F,LA Clippers,2203000,lucmbahamoute
+288,Georgios Papagiannis,C,Sacramento Kings,2202240,georgiospapagiannis
+289,Mo Williams,PG,Denver Nuggets,2194500,mowilliams
+290,Andre Roberson,F,Oklahoma City Thunder,2183072,andreroberson
+291,Joe Ingles,F,Utah Jazz,2150000,joeingles
+292,T.J. Warren,SF,Phoenix Suns,2128920,tjwarren
+293,Rudy Gobert,C,Utah Jazz,2121288,rudygobert
+294,Cameron Payne,PG,Chicago Bulls,2112480,cameronpayne
+295,Denzel Valentine,G,Chicago Bulls,2092200,denzelvalentine
+296,Tim Frazier,PG,New Orleans Pelicans,2090000,timfrazier
+297,Kendall Marshall,PG,Milwaukee Bucks,2048257,kendallmarshall
+298,Adreian Payne,PF,Minnesota Timberwolves,2022240,adreianpayne
+299,Kelly Oubre Jr.,G,Washington Wizards,2006640,kellyoubrejr
+300,Juancho Hernangomez,PF,Denver Nuggets,1987440,juanchohernangomez
+301,Lucas Nogueira,C,Toronto Raptors,1921320,lucasnogueira
+302,Jusuf Nurkic,C,Portland Trail Blazers,1921320,jusufnurkic
+303,Terry Rozier,G,Boston Celtics,1906440,terryrozier
+304,James Young,G,Boston Celtics,1825200,jamesyoung
+305,Rashad Vaughn,G,Milwaukee Bucks,1811040,rashadvaughn
+306,Kevin Seraphin,C,Indiana Pacers,1800000,kevinseraphin
+307,Wade Baldwin IV,G,Memphis Grizzlies,1793760,wadebaldwiniv
+308,Quincy Acy,F,Brooklyn Nets,1790092,quincyacy
+309,Tyler Ennis,G,Los Angeles Lakers,1733880,tylerennis
+310,Sam Dekker,F,Houston Rockets,1720560,samdekker
+311,Joffrey Lauvergne,F,Chicago Bulls,1709719,joffreylauvergne
+312,Henry Ellenson,PF,Detroit Pistons,1704120,henryellenson
+313,Gary Harris,G,Denver Nuggets,1655880,garyharris
+314,Jerian Grant,G,Chicago Bulls,1643040,jeriangrant
+315,Malik Beasley,SG,Denver Nuggets,1627320,malikbeasley
+316,Delon Wright,G,Toronto Raptors,1577280,delonwright
+317,Caris LeVert,G,Brooklyn Nets,1562280,carislevert
+318,David Lee,PF,San Antonio Spurs,1551659,davidlee
+319,Caron Butler,SF,Sacramento Kings,1551659,caronbutler
+320,Mitch McGary,PF,Oklahoma City Thunder,1526040,mitchmcgary
+321,Justin Anderson,F,Philadelphia 76ers,1514160,justinanderson
+322,Marcelinho Huertas,PG,Los Angeles Lakers,1500000,marcelinhohuertas
+323,DeAndre' Bembry,SG,Atlanta Hawks,1499760,deandrebembry
+324,Jordan Adams,SG,Memphis Grizzlies,1465080,jordanadams
+325,Bobby Portis,F,Chicago Bulls,1453680,bobbyportis
+326,Demetrius Jackson,G,Boston Celtics,1450000,demetriusjackson
+327,Malachi Richardson,G,Sacramento Kings,1439800,malachirichardson
+328,Rodney Hood,SG,Utah Jazz,1406520,rodneyhood
+329,JaVale McGee,C,Golden State Warriors,1403611,javalemcgee
+330,Marreese Speights,F,LA Clippers,1403611,marreesespeights
+331,Michael Beasley,F,Milwaukee Bucks,1403611,michaelbeasley
+332,Rondae Hollis Jefferson,SF,Brooklyn Nets,1395600,rondaehollisjefferson
+333,Deyonta Davis,F,Memphis Grizzlies,1369299,deyontadavis
+334,Nikola Jokic,C,Denver Nuggets,1358500,nikolajokic
+335,Shabazz Napier,G,Portland Trail Blazers,1350120,shabazznapier
+336,Guillermo Hernangomez,C,New York Knicks,1350000,guillermohernangomez
+337,Willy Hernangomez,C,New York Knicks,1350000,willyhernangomez
+338,Tyus Jones,G,Minnesota Timberwolves,1339680,tyusjones
+339,Sasha Kaun,C,Philadelphia 76ers,1333240,sashakaun
+340,Timothe Luwawu-Cabarrot,SG,Philadelphia 76ers,1326960,timotheluwawucabarrot
+341,Clint Capela,C,Houston Rockets,1296240,clintcapela
+342,Jarell Martin,F,Memphis Grizzlies,1286160,jarellmartin
+343,Brice Johnson,PF,LA Clippers,1273920,bricejohnson
+344,Luke Babbitt,F,Miami Heat,1227286,lukebabbitt
+345,Jeremy Evans,F,Atlanta Hawks,1227286,jeremyevans
+346,Jordan Mickey,F,Boston Celtics,1223653,jordanmickey
+347,CJ Wilcox,G,Orlando Magic,1209600,cjwilcox
+348,Larry Nance Jr.,F,Los Angeles Lakers,1207680,larrynancejr
+349,Pascal Siakam,F,Toronto Raptors,1196040,pascalsiakam
+350,Kyle Anderson,F,San Antonio Spurs,1192080,kyleanderson
+351,Josh Huestis,F,Oklahoma City Thunder,1191480,joshhuestis
+352,Chris McCullough,F,Washington Wizards,1191480,chrismccullough
+353,Livio Jean-Charles,SF,San Antonio Spurs,1188840,liviojeancharles
+354,Skal Labissiere,C,Sacramento Kings,1188840,skallabissiere
+355,Kevon Looney,F,Golden State Warriors,1182840,kevonlooney
+356,Dejounte Murray,G,San Antonio Spurs,1180080,dejountemurray
+357,Damian Jones,C,Golden State Warriors,1171560,damianjones
+358,Isaiah Whitehead,G,Brooklyn Nets,1074145,isaiahwhitehead
+359,Rakeem Christmas,PF,Indiana Pacers,1052342,rakeemchristmas
+360,Joe Young,G,Indiana Pacers,1052342,joeyoung
+361,Tony Wroten,SG,Memphis Grizzlies,1050961,tonywroten
+362,John Jenkins,G,Phoenix Suns,1050961,johnjenkins
+363,Chris Johnson,SG,Houston Rockets,1050961,chrisjohnson
+364,Glenn Robinson III,F,Indiana Pacers,1050500,glennrobinsoniii
+365,Montrezl Harrell,C,Houston Rockets,1045000,montrezlharrell
+366,Ivica Zubac,C,Los Angeles Lakers,1034956,ivicazubac
+367,Richaun Holmes,F,Philadelphia 76ers,1025831,richaunholmes
+368,Mike Muscala,C,Atlanta Hawks,1015696,mikemuscala
+369,Robert Covington,PF,Philadelphia 76ers,1015696,robertcovington
+370,Isaiah Canaan,G,Chicago Bulls,1015696,isaiahcanaan
+371,DeAndre Liggins,G,Dallas Mavericks,1015696,deandreliggins
+372,Anthony Bennett,F,Brooklyn Nets,1015696,anthonybennett
+373,Andrew Goudelock,PG,Houston Rockets,1015696,andrewgoudelock
+374,Justin Holiday,F,New York Knicks,1015696,justinholiday
+375,Jeff Withey,C,Utah Jazz,1015696,jeffwithey
+376,Willie Reed,C,Miami Heat,1015696,williereed
+377,Brian Roberts,PG,Charlotte Hornets,980431,brianroberts
+378,Jarnell Stokes,C,Denver Nuggets,980431,jarnellstokes
+379,Ty Lawson,G,Sacramento Kings,980431,tylawson
+380,Nate Wolters,PG,Utah Jazz,980431,natewolters
+381,Henry Sims,C,Utah Jazz,980431,henrysims
+382,Eric Moreland,C,Oklahoma City Thunder,980431,ericmoreland
+383,Markel Brown,G,Oklahoma City Thunder,980431,markelbrown
+384,Chris Wright,SF,Oklahoma City Thunder,980431,chriswright
+385,Raymond Felton,G,LA Clippers,980431,raymondfelton
+386,Jordan Farmar,PG,Sacramento Kings,980431,jordanfarmar
+387,Jerami Grant,F,Oklahoma City Thunder,980431,jeramigrant
+388,Greg Stiemsma,C,Portland Trail Blazers,980431,gregstiemsma
+389,James Michael McAdoo,SF,Golden State Warriors,980431,jamesmichaelmcadoo
+390,Cory Jefferson,F,Philadelphia 76ers,980431,coryjefferson
+391,Elton Brand,PF,Philadelphia 76ers,980431,eltonbrand
+392,Damjan Rudez,SF,Orlando Magic,980431,damjanrudez
+393,Arinze Onuaku,PF,Orlando Magic,980431,arinzeonuaku
+394,Lou Amundson,PF,New York Knicks,980431,louamundson
+395,Sasha Vujacic,SG,New York Knicks,980431,sashavujacic
+396,Marcus Thornton,SG,Washington Wizards,980431,marcusthornton
+397,Toure' Murry,SF,Minnesota Timberwolves,980431,touremurry
+398,John Lucas III,PG,Minnesota Timberwolves,980431,johnlucasiii
+399,Rasual Butler,SF,Minnesota Timberwolves,980431,rasualbutler
+400,Orlando Johnson,SG,Milwaukee Bucks,980431,orlandojohnson
+401,Xavier Henry,SG,Milwaukee Bucks,980431,xavierhenry
+402,Steve Novak,SF,Milwaukee Bucks,980431,stevenovak
+403,Jason Terry,G,Milwaukee Bucks,980431,jasonterry
+404,Metta World Peace,SF,Los Angeles Lakers,980431,mettaworldpeace
+405,Alan Anderson,SG,LA Clippers,980431,alananderson
+406,Brandon Bass,PF,LA Clippers,980431,brandonbass
+407,Dorell Wright,SF,LA Clippers,980431,dorellwright
+408,JaKarr Sampson,SF,Indiana Pacers,980431,jakarrsampson
+409,Shayne Whittington,PF,Indiana Pacers,980431,shaynewhittington
+410,Pablo Prigioni,PG,Houston Rockets,980431,pabloprigioni
+411,Gerald Green,G,Boston Celtics,980431,geraldgreen
+412,Phil Pressey,PG,Golden State Warriors,980431,philpressey
+413,Devyn Marble,G,Golden State Warriors,980431,devynmarble
+414,JaMychal Green,F,Memphis Grizzlies,980431,jamychalgreen
+415,Elliot Williams,SG,Golden State Warriors,980431,elliotwilliams
+416,David West,F,Golden State Warriors,980431,davidwest
+417,Joe Harris,SF,Brooklyn Nets,980431,joeharris
+418,Cameron Bairstow,PF,Detroit Pistons,980431,cameronbairstow
+419,Beno Udrih,PG,Detroit Pistons,980431,benoudrih
+420,Jorge Gutierrez,G,Denver Nuggets,980431,jorgegutierrez
+421,Robbie Hummel,SF,Denver Nuggets,980431,robbiehummel
+422,Anderson Varejao,C,Golden State Warriors,980431,andersonvarejao
+423,James Jones,SG,Cleveland Cavaliers,980431,jamesjones
+424,Chris Andersen,PF,Cleveland Cavaliers,980431,chrisandersen
+425,Sean Kilpatrick,G,Brooklyn Nets,980431,seankilpatrick
+426,Ian Clark,G,Golden State Warriors,980431,ianclark
+427,Robert Sacre,C,New Orleans Pelicans,980431,robertsacre
+428,Thomas Robinson,F,Los Angeles Lakers,980431,thomasrobinson
+429,Will Bynum,PG,Atlanta Hawks,980431,willbynum
+430,Stephen Zimmerman,C,Orlando Magic,950000,stephenzimmerman
+431,Andrew Harrison,G,Memphis Grizzlies,945000,andrewharrison
+432,Raul Neto,PG,Utah Jazz,937800,raulneto
+433,Malcolm Brogdon,G,Milwaukee Bucks,925000,malcolmbrogdon
+434,Tyler Ulis,G,Phoenix Suns,918369,tylerulis
+435,Reggie Williams,SF,New Orleans Pelicans,895197,reggiewilliams
+436,DJ Stephens,G,Memphis Grizzlies,874636,djstephens
+437,D.J. Kennedy,SG,Memphis Grizzlies,874636,djkennedy
+438,Jonathon Simmons,G,San Antonio Spurs,874636,jonathonsimmons
+439,Casper Ware,G,Melbourne Melbourne United,874636,casperware
+440,Nick Johnson,G,San Antonio Spurs,874636,nickjohnson
+441,Darrun Hilliard,G,Detroit Pistons,874636,darrunhilliard
+442,Duje Dukan,PF,Sacramento Kings,874636,dujedukan
+443,Grant Jerrett,PF,Portland Trail Blazers,874636,grantjerrett
+444,Branden Dawson,SF,Orlando Magic,874636,brandendawson
+445,Kevin Murphy,SG,Orlando Magic,874636,kevinmurphy
+446,Alan Williams,C,Phoenix Suns,874636,alanwilliams
+447,Xavier Munford,G,Milwaukee Bucks,874636,xaviermunford
+448,Pat Connaughton,G,Portland Trail Blazers,874636,patconnaughton
+449,J.J. O'Brien,SF,Milwaukee Bucks,874636,jjobrien
+450,Josh Richardson,SG,Miami Heat,874636,joshrichardson
+451,Keith Benson,PF,Miami Heat,874636,keithbenson
+452,Christian Wood,F,Charlotte Hornets,874636,christianwood
+453,Travis Wear,F,Los Angeles Lakers,874636,traviswear
+454,Norman Powell,G,Toronto Raptors,874636,normanpowell
+455,T.J. McConnell,G,Philadelphia 76ers,874636,tjmcconnell
+456,Luis Montero,SG,Detroit Pistons,874636,luismontero
+457,Jordan McRae,G,Cleveland Cavaliers,874636,jordanmcrae
+458,Aaron Harrison,G,Charlotte Hornets,874636,aaronharrison
+459,Salah Mejri,C,Dallas Mavericks,874636,salahmejri
+460,John Holland,G,Cleveland Cavaliers,874636,johnholland
+461,Cristiano Felicio,PF,Chicago Bulls,874636,cristianofelicio
+462,Cliff Alexander,PF,New Orleans Pelicans,874636,cliffalexander
+463,RJ Hunter,G,Chicago Bulls,864346,rjhunter
+464,Paul Zipser,F,Chicago Bulls,750000,paulzipser
+465,Spencer Dinwiddie,PG,Brooklyn Nets,726672,spencerdinwiddie
+466,Bobby Brown,PG,Houston Rockets,680534,bobbybrown
+467,AJ Hammons,C,Dallas Mavericks,650000,ajhammons
+468,Michael Gbinije,SG,Detroit Pistons,650000,michaelgbinije
+469,Georges Niang,F,Indiana Pacers,650000,georgesniang
+470,Joel Bolomboy,PF,Utah Jazz,600000,joelbolomboy
+471,Jake Layman,F,Portland Trail Blazers,600000,jakelayman
+472,Marcus Paige,G,Charlotte Hornets,543471,marcuspaige
+473,Rasheed Sulaimon,G,Charlotte Hornets,543471,rasheedsulaimon
+474,Andrew Andrews,G,Charlotte Hornets,543471,andrewandrews
+475,Davis Bertans,SF,San Antonio Spurs,543471,davisbertans
+476,Vince Hunter,SF,Memphis Grizzlies,543471,vincehunter
+477,Shaquille Harrison,G,Memphis Grizzlies,543471,shaquilleharrison
+478,Patrick McCaw,SF,Golden State Warriors,543471,patrickmccaw
+479,Kay Felder,G,Cleveland Cavaliers,543471,kayfelder
+480,Yanick Moreira,C,Toronto Raptors,543471,yanickmoreira
+481,Kyle Wiltjer,F,Houston Rockets,543471,kylewiltjer
+482,Brady Heslip,SG,Toronto Raptors,543471,bradyheslip
+483,E.J. Singler,SF,Toronto Raptors,543471,ejsingler
+484,Drew Crawford,SG,Toronto Raptors,543471,drewcrawford
+485,Daniel Ochefu,PF,Washington Wizards,543471,danielochefu
+486,Ron Baker,G,New York Knicks,543471,ronbaker
+487,Jalen Jones,F,Washington Wizards,543471,jalenjones
+488,Isaiah Cousins,G,Utah Jazz,543471,isaiahcousins
+489,Kyle Collinsworth,G,Utah Jazz,543471,kylecollinsworth
+490,Kaleb Tarczewski,C,Oklahoma City Thunder,543471,kalebtarczewski
+491,Semaj Christon,PG,Oklahoma City Thunder,543471,semajchriston
+492,Richard Solomon,F,Oklahoma City Thunder,543471,richardsolomon
+493,Matt Costello,F,San Antonio Spurs,543471,mattcostello
+494,Nicolas Laprovittola,G,San Antonio Spurs,543471,nicolaslaprovittola
+495,Brandon Paul,G,San Antonio Spurs,543471,brandonpaul
+496,Ryan Richards,PF,San Antonio Spurs,543471,ryanrichards
+497,Chinanu Onuaku,C,Houston Rockets,543471,chinanuonuaku
+498,Gracin Bakumanya,C,Phoenix Suns,543471,gracinbakumanya
+499,Derek Cooke Jr.,PF,Phoenix Suns,543471,derekcookejr
+500,Maurice Ndour,SF,New York Knicks,543471,mauricendour
+501,J.P. Tokoto,SG,New York Knicks,543471,jptokoto
+502,James Webb III,F,Brooklyn Nets,543471,jameswebbiii
+503,Egidijus Mockevicius,PF,Brooklyn Nets,543471,egidijusmockevicius
+504,Beau Beech,SG,Brooklyn Nets,543471,beaubeech
+505,Dorian Finney-Smith,F,Dallas Mavericks,543471,dorianfinneysmith
+506,C.J. Williams,G,Brooklyn Nets,543471,cjwilliams
+507,Bryn Forbes,SG,San Antonio Spurs,543471,brynforbes
+508,Treveon Graham,F,Charlotte Hornets,543471,treveongraham
+509,Marshall Plumlee,C,New York Knicks,543471,marshallplumlee
+510,Cheick Diallo,F,New Orleans Pelicans,543471,cheickdiallo
+511,Stefan Jankovic,PF,Miami Heat,543471,stefanjankovic
+512,Julian Jacobs,PG,Los Angeles Lakers,543471,julianjacobs
+513,Zach Auguste,F,Los Angeles Lakers,543471,zachauguste
+514,Nick Zeisloft,G,Golden State Warriors,543471,nickzeisloft
+515,Tim Quarterman,G,Portland Trail Blazers,543471,timquarterman
+516,Fred VanVleet,G,Toronto Raptors,543471,fredvanvleet
+517,Elgin Cook,SF,Golden State Warriors,543471,elgincook
+518,Rodney McGruder,G,Miami Heat,543471,rodneymcgruder
+519,Scott Wood,SG,Golden State Warriors,543471,scottwood
+520,Cameron Jones,SG,Golden State Warriors,543471,cameronjones
+521,Nikola Jovanovic,PF,Detroit Pistons,543471,nikolajovanovic
+522,Danuel House Jr.,SF,Washington Wizards,543471,danuelhousejr
+523,Ryan Arcidiacono,G,Detroit Pistons,543471,ryanarcidiacono
+524,Trey Freeman,PG,Detroit Pistons,543471,treyfreeman
+525,Derrick Jones Jr.,F,Phoenix Suns,543471,derrickjonesjr
+526,Ben Bentil,PF,Dallas Mavericks,543471,benbentil
+527,Jameel Warney,PF,Dallas Mavericks,543471,jameelwarney
+528,Keith Hornsby,G,Dallas Mavericks,543471,keithhornsby
+529,Sheldon Mac,G,Washington Wizards,543471,sheldonmac
+530,Diamond Stone,C,LA Clippers,543471,diamondstone
+531,D'Vauntes Smith-Rivera,PG,Chicago Bulls,543471,dvauntessmithrivera
+532,Alex Caruso,G,Oklahoma City Thunder,543471,alexcaruso
+533,Thomas Walkup,SG,Chicago Bulls,543471,thomaswalkup
+534,J.J. Avila,PF,Chicago Bulls,543471,jjavila
+535,Julyan Stone,G,Chicago Bulls,543471,julyanstone
+536,Quincy Ford,SG,New Orleans Pelicans,543471,quincyford
+537,Jonathan Holmes,PF,Boston Celtics,543471,jonathanholmes
+538,Nicolas Brussino,SF,Dallas Mavericks,543471,nicolasbrussino
+539,Cat Barber,G,Atlanta Hawks,543471,catbarber
+540,Jonathan Gibson,G,Dallas Mavericks,469943,jonathangibson
+541,Toney Douglas,PG,Memphis Grizzlies,379159,toneydouglas
+542,Ryan Kelly,PF,Atlanta Hawks,286785,ryankelly
+543,Ronnie Price,PG,Phoenix Suns,276828,ronnieprice
+544,Deron Williams,PG,Cleveland Cavaliers,259526,deronwilliams
+545,Isaiah Taylor,G,Houston Rockets,255000,isaiahtaylor
+546,Jose Calderon,G,Atlanta Hawks,247991,josecalderon
+547,Lamar Patterson,SG,Atlanta Hawks,246956,lamarpatterson
+548,Andrew Bogut,C,Cleveland Cavaliers,242224,andrewbogut
+549,Matt Barnes,SF,Golden State Warriors,242224,mattbarnes
+550,Yogi Ferrell,PG,Dallas Mavericks,207798,yogiferrell
+551,Larry Sanders,PF,Cleveland Cavaliers,207722,larrysanders
+552,Jordan Crawford,G,New Orleans Pelicans,173099,jordancrawford
+553,Johnny O'Bryant III,F,Charlotte Hornets,161483,johnnyobryantiii
+554,Chasson Randle,G,Philadelphia 76ers,143860,chassonrandle
+555,Omri Casspi,F,Minnesota Timberwolves,138414,omricasspi
+556,Ray McCallum,PG,Charlotte Hornets,121112,raymccallum
+557,Hollis Thompson,F,New Orleans Pelicans,115344,hollisthompson
+558,Derrick Williams,PF,Cleveland Cavaliers,115344,derrickwilliams
+559,Manny Harris,PG,Dallas Mavericks,115344,mannyharris
+560,Wayne Selden,G,New Orleans Pelicans,83119,wayneselden
+561,Troy Williams,F,Houston Rockets,76725,troywilliams
+562,Archie Goodwin,SG,Brooklyn Nets,75000,archiegoodwin
+563,David Nwaba,SF,Los Angeles Lakers,73528,davidnwaba
+564,Mike Tobey,C,Charlotte Hornets,67135,miketobey
+565,Justin Harper,PF,Philadelphia 76ers,57672,justinharper
+566,Alonzo Gee,SF,Denver Nuggets,57672,alonzogee
+567,Jarell Eddie,F,Phoenix Suns,57672,jarelleddie
+568,Jarrett Jack,G,New Orleans Pelicans,57672,jarrettjack
+569,Jarrod Uthoff,F,Dallas Mavericks,47953,jarroduthoff
+570,Alex Poythress,F,Philadelphia 76ers,35166,alexpoythress
+571,Gary Payton II,G,Milwaukee Bucks,35116,garypaytonii
+572,Patricio Garino,SG,Orlando Magic,31969,patriciogarino
+573,Pierre Jackson,PG,Dallas Mavericks,31969,pierrejackson
+574,Elijah Millsap,F,Phoenix Suns,23069,elijahmillsap
+575,Quinn Cook,PG,Dallas Mavericks,15984,quinncook
+576,Axel Toupane,SG,New Orleans Pelicans,15435,axeltoupane
+577,Dahntay Jones,SG,Cleveland Cavaliers,5767,dahntayjones

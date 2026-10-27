@@ -100,3 +100,21 @@ Win Shares and actual team wins are different measures and are reported separate
 - Expand the comparison to all 30 teams using consistent historical cap records.
 - Compare multiple seasons to examine changes in contracts and roster construction.
 - Add postseason player statistics and additional measures of production.
+
+## Running the project
+
+Developed with Python 3.15.1 on Windows.
+
+From the project folder, run these commands in PowerShell:
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe main.py
+.\.venv\Scripts\python.exe sql_analysis.py
+.\.venv\Scripts\python.exe team_comparison.py
+```
+
+Run `main.py` first because it creates processed tables used by the other scripts.
+
+The Power BI report uses local CSV file paths. To refresh it on another computer, update the source paths through **Transform data → Data source settings → Change Source** in Power BI Desktop.

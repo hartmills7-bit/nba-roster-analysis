@@ -433,3 +433,25 @@ fig.savefig(scatter_path, dpi=200)
 plt.close(fig)
 
 print(f"\nPlayer chart saved to: {scatter_path}")
+
+powerbi_players = warriors_cap_value[
+    ["Player", "Group", "G", "MP", "WS", "BPM", "Cap_Hit"]
+].copy()
+
+powerbi_players = powerbi_players.rename(columns={
+    "G": "Games",
+    "MP": "Minutes",
+    "WS": "Win_Shares",
+    "BPM": "Box_Plus_Minus"
+})
+
+powerbi_players["Season"] = "2016-17"
+powerbi_players["Team"] = "GSW"
+
+powerbi_players.to_csv(
+    output_folder / "powerbi_warriors_players_2017.csv",
+    index=False
+)
+
+print("\nPower BI player table saved.")
+print("Player rows:", len(powerbi_players))

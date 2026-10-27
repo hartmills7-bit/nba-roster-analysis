@@ -124,3 +124,43 @@ fig.savefig(
 plt.close(fig)
 
 print("\nTeam comparison chart saved.")
+
+team_results = pd.read_csv(
+    project_folder / "data" / "team_results_2017.csv"
+)
+
+team_outcomes = team_value.merge(
+    team_results,
+    on=["Season", "Team"],
+    how="left",
+    validate="one_to_one"
+)
+
+if team_outcomes["Regular_Season_Wins"].isna().any():
+    raise ValueError("A comparison team is missing results.")
+
+team_outcomes["Wins_Per_Cap_Million"] = (
+    team_outcomes["Regular_Season_Wins"]
+    / team_outcomes["Cap_Millions"]
+)
+
+print("\nTEAM SPENDING AND OUTCOMES")
+print(
+    team_outcomes[
+        [
+            "Team",
+            "Cap_Millions",
+            "Regular_Season_Wins",
+            "Total_Win_Shares",
+            "Wins_Per_Cap_Million",
+            "Playoff_Wins",
+            "Playoff_Losses",
+            "Playoff_Result"
+        ]
+    ].round(3).to_string(index=False)
+)
+
+team_outcomes.to_csv(
+    processed_folder / "team_spending_outcomes_2017.csv",
+    index=False
+)

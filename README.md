@@ -59,3 +59,30 @@ prorated contracts also affect comparisons of production per dollar.
 - Add comparison teams using consistent cap data.
 - Analyze team results alongside player production.
 - Extend the project with SQL and a Power BI dashboard.
+
+## Four-team comparison
+
+The comparison currently includes Golden State, Houston,
+San Antonio, and Cleveland for the 2016–17 season.
+
+Golden State led this selected group in both regular-season
+Win Shares and actual wins per $1 million of cap allocations.
+The Warriors recorded 67 regular-season wins and went 16–1
+in the playoffs to win the championship.
+
+Houston had the lowest cap allocation total of the four teams
+and ranked second on both regular-season efficiency measures.
+
+Cleveland had the highest cap allocation total and the lowest
+regular-season efficiency ratios in this group, but still reached
+the NBA Finals. This shows why playoff outcomes should be
+considered alongside regular-season measures.
+
+These comparisons describe one season and four selected teams.
+They do not establish a league-wide ranking or prove that
+spending decisions caused the results.
+
+## Additional tools used
+
+- SQLite and SQL for selecting, filtering, and aggregating data
+- Git and GitHub for version control and project storage

@@ -1,0 +1,5 @@
+Team,Players_Used,Total_Win_Shares,Season,Total_Cap_Allocations,Source,Cap_Millions,WS_Per_Cap_Million,Regular_Season_Wins,Regular_Season_Losses,Playoff_Wins,Playoff_Losses,Playoff_Result,Wins_Per_Cap_Million
+GSW,17,67.9,2016-17,100241842,Spotrac,100.241842,0.6773618545437343,67,15,16,1,Won NBA Finals,0.6683835678119322
+HOU,18,55.2,2016-17,90968493,Spotrac,90.968493,0.6068035006362038,55,27,6,5,Lost Western Conference Semifinals,0.6046049372281016
+SAS,16,60.3,2016-17,108372141,Spotrac,108.372141,0.5564160626853353,61,21,8,8,Lost Western Conference Finals,0.5628752872936228
+CLE,21,49.6,2016-17,127570594,Spotrac,127.570594,0.38880433526867486,51,31,13,5,Lost NBA Finals,0.39977865118351646

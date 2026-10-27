@@ -10,3 +10,6 @@ __pycache__/
 
 # Backup script
 main_backup.py
+
+# Generated SQLite database
+data/processed/*.db
